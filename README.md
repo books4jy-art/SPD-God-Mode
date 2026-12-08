@@ -1,49 +1,47 @@
-# SPD God Mode
+# SPD Labs
 
-A mod menu for Android's **Shattered Pixel Dungeon** that runs **inside the official app**, in the
-style of the Canvas mod loader for Sky.
+An experimental mod menu for Android's **Shattered Pixel Dungeon** that runs **inside the official
+app**, in the style of the Canvas mod loader for Sky. (It used to be called SPD God Mode.)
 
-![The mod menu over the game: the Items and Cheats tabs](docs/preview.png)
+![The Labs window's Levels tab over the game](docs/labs-levels.png)
 
-*Preview of the menu on a 1080×2340 phone, made with the game's own art at the same sizes the app
-uses, drawn over a screenshot of the game. The MOD button is drawn at the game's own pixel scale,
-and the menu window at 80% of that size.*
+*The Levels tab, from a desktop test build of the same Labs window (on the phone, the button in the
+corner reads **LABS**).*
 
-There are two ways to get it: a ready-made copy of the game with the menu built in (no root), or
-SPD God Mode as an **Xposed module**: with **LSPosed** (rooted phones) or **LSPatch** (no root) it
-loads into the official Shattered Pixel Dungeon app itself and draws a MOD button over the game. It
-works on your real game and your real saves, and the menu is drawn with the game's own interface
-art: its window frame, red buttons, tabs, checkboxes, pixel font and item sprites, at the game's own
-pixel scale.
+There are two ways to get it: SPD Labs as an **Xposed module** (with **LSPosed** on rooted phones or
+**LSPatch** without root it loads into the official Shattered Pixel Dungeon app itself), or launcher
+mode: opening SPD Labs goes straight into the installed game, running inside SPD Labs (with
+separate saves). The Labs window is the game's own interface: its window frame, tabs, buttons,
+pixel font and sprites.
 
-Without LSPosed or LSPatch, the same APK also works on its own like Canvas: opening it goes
-straight into the installed game, running inside SPD God Mode (with separate saves).
+## The Labs window
 
-## The mod menu
+Tap the red **LABS** button in the game (drag it to move it). The window has five tabs:
 
-Tap the red **MOD** button in the game (drag it to move it):
-
-- **Items:** every item the game can make, shown as its sprite in backpack-style slots, sorted by
-  kind (trinkets, weapons, armor, thrown weapons, wands, rings, artifacts, food, potions, seeds,
-  scrolls, stones, exotic potions and scrolls, bags and more). Pick an upgrade level and an amount,
-  then tap a sprite to put that item in your backpack. Hold a sprite to see its name. There is a
-  search box too.
-- **Cheats:**
-  - **No damage** (nothing can hurt you, shown as a golden glow) and **Infinite health** (health
-    refills to full all the time) are separate toggles.
-  - Type how many **levels**, **strength**, **gold** or **alchemy energy** to add, then tap Add.
-  - Heal to full, fill hunger, identify everything you carry.
-- **Map:** reveal the whole floor (with secret doors), reveal hidden traps, go down or up a floor.
-- **Info:** a corner box with your floor, health and gold, hidden traps left, and the health of
-  every enemy in sight.
+- **Items:** every item the game can make, as sprites in a grid, sorted by kind. Pick an upgrade
+  level and an amount, then tap a sprite to put it in your backpack.
+- **Spawn:** a grid of every **enemy**, **trap** and **object** (skeletons, gravestones, remains,
+  chests, locked and crystal chests with their keys, statues, barricades, bookshelves, grass,
+  embers). Tap one, then tap tiles in the dungeon to place it there, as many as you like. Tap your
+  hero to stop.
+- **Levels:**
+  - **Rebuild this floor as:** every level layout in the game, by region (Sewers, Prison, Caves,
+    City, Halls), including the boss floors (marked with a skull) and the final floor. Tap one to
+    rebuild the floor you're on with that layout. Boss layouts on other floors are experimental.
+  - **Go to floor:** floors 1 to 26; tap a number to travel there.
+- **Cheats:** **No damage** and **Infinite health** toggles; add levels, strength, gold or alchemy
+  energy; heal, fill hunger, identify everything you carry.
+- **View:** **Enemy hitboxes** (every enemy in sight gets a red box on its tile, allies a green
+  one), an **Info overlay** (floor, health, gold, hidden traps, enemy health), reveal the map,
+  reveal hidden traps, remove all enemies.
 
 ## Install
 
 ### No root: the game with the menu built in (easiest)
 
 [apk/Shattered-Pixel-Dungeon-4.0.2-God-Mode.apk](apk/Shattered-Pixel-Dungeon-4.0.2-God-Mode.apk)
-is Shattered Pixel Dungeon 4.0.2 built from the official source, unchanged except for the MOD menu
-on top. It installs as "Shattered Pixel Dungeon", in place of the official app.
+is Shattered Pixel Dungeon 4.0.2 built from the official source, unchanged except for the older
+SPD God Mode menu (Items, Cheats, Map, Info) on top; it doesn't have the Labs features. It installs as "Shattered Pixel Dungeon", in place of the official app.
 
 1. Uninstall the official Shattered Pixel Dungeon. **This deletes its saves on the phone:** Android
    won't install a differently signed copy over it, and without root its saves can't be copied out.
@@ -54,9 +52,9 @@ Its update checks are turned off, since the official updates can't install over 
 changes are in [builtin/god-mode-builtin.patch](builtin/god-mode-builtin.patch), made against
 Shattered Pixel Dungeon v4.0.2.
 
-### Keeping the official app: SPD God Mode module
+### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-God-Mode-1.7.apk](apk/SPD-God-Mode-1.7.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.0.apk](apk/SPD-Labs-2.0.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
@@ -64,8 +62,8 @@ launcher mode.
 
 #### Rooted phone: LSPosed
 
-1. Install the SPD God Mode APK.
-2. In **LSPosed**, open Modules, turn on **SPD God Mode**, and tick **Shattered Pixel Dungeon** in
+1. Install the SPD Labs APK.
+2. In **LSPosed**, open Modules, turn on **SPD Labs**, and tick **Shattered Pixel Dungeon** in
    its scope (it is suggested already).
 3. Force-stop Shattered Pixel Dungeon (or restart the phone), then open the game as usual.
 
@@ -73,8 +71,8 @@ The official app is not changed, and the menu works on its normal saves.
 
 #### No root: LSPatch
 
-1. Install **LSPatch** and the SPD God Mode APK.
-2. In LSPatch, patch the Shattered Pixel Dungeon app and include SPD God Mode as a module
+1. Install **LSPatch** and the SPD Labs APK.
+2. In LSPatch, patch the Shattered Pixel Dungeon app and include SPD Labs as a module
    (in "integrated" mode the module is built into the patched app).
 3. Uninstall the original Shattered Pixel Dungeon, then install the patched one LSPatch made.
 
@@ -83,43 +81,52 @@ deletes the original's saves on the phone.
 
 #### Without either: launcher mode (like Canvas)
 
-Open **SPD God Mode**: it goes straight into your installed Shattered Pixel Dungeon, running inside
-SPD God Mode with the MOD button on top, and every hero unlocked from the start. This is how
+Open **SPD Labs**: it goes straight into your installed Shattered Pixel Dungeon, running inside
+SPD Labs with the LABS button on top, and every hero unlocked from the start. This is how
 Canvas runs Sky. Saves and unlocks made this way are separate from the official app's (whose own
 progress is never touched) (Sky keeps its progress online, so Canvas doesn't have that
 problem; Shattered Pixel Dungeon keeps its saves on the phone).
 
-To choose a different game or read the setup notes, long-press the SPD God Mode icon and pick
+To choose a different game or read the setup notes, long-press the SPD Labs icon and pick
 **Settings**. That screen also opens by itself if the game can't start, with what went wrong.
 
 ## Things to know
 
+- Labs is experimental. Odd combinations (a boss layout on a normal floor, a boss placed on floor 1)
+  can behave strangely; going to another floor puts things right.
 - The menu only changes the game while your hero is waiting for you to act, like the game's own
   buttons do. If you tap something mid-turn, it happens a moment later.
-- If the game ever crashes in launcher mode, SPD God Mode shows what went wrong the next time you
+- If the game ever crashes in launcher mode, SPD Labs shows what went wrong the next time you
   open it. A screenshot of that screen helps fix it.
 
-- The menu finds the game's classes by name. It is written for v4.0.2 and should keep working with
-  later versions unless they rename things; a menu button that stops working shows a message
-  instead of crashing the game.
+- The Labs window is written for v4.0.2 of the game. A later version that renames things inside the
+  game may stop it from opening.
 - It also works with the "Shattered PD Custom" APK.
 
 ## How it works
 
+- The Labs window itself (`labs/src/com/spdlabs`) is written against the game's own classes and
+  compiled to `src/main/assets/labs.dex`. At run time `LabsLoader` loads it with the game's class
+  loader as its parent, so the window is a real game window (`WndTabbed`) shown with
+  `GameScene.show`, and placing things uses the game's own tile picker.
 - As a module, `xposed/ModEntry` is loaded into the game's own process by LSPosed or LSPatch. It
-  hooks the game's `AndroidLauncher.onCreate` and attaches `ModMenu` to the game's activity.
-- `ModMenu` is plain Android views over the game's surface, styled by `PixelArt` with the game's
-  own art. `GameApi` does each action by reflection, on the game's render thread, between frames.
+  hooks the game's `AndroidLauncher.onCreate` and attaches `ModMenu` (the LABS button) to the
+  game's activity.
 - In launcher mode, `GameLoader` loads the installed game's APK(s) in a class loader of its own,
   `CanvasComponentFactory` creates the game's own activity in place of `GameActivity`, and
   `CanvasApp` gives it the game's assets (through Android 11's `ResourcesLoader`) before attaching
-  the same menu.
+  the same button.
 
 ## Building
 
 ```sh
 ./gradlew assembleRelease
 ```
+
+`src/main/assets/labs.dex` is checked in. To rebuild it after changing `labs/src`, run
+`labs/build-labs.sh` with `GAME_CLASSES` set to the compiled core and SPD-classes jars of
+Shattered Pixel Dungeon v4.0.2 and `GDX_JAR` to libGDX 1.14.0. With `OFFICIAL_APK` set to the
+official APK it also checks that everything Labs uses exists in that build.
 
 Release signing reads the keystore from the `SPD_KEYSTORE` and `SPD_KEYSTORE_PASS` environment
 variables (key alias `spdcustom`). Needs JDK 17+ and the Android SDK (platform 36). The Xposed API (`de.robv.android.xposed:api:82`)

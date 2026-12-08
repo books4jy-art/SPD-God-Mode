@@ -1,3 +1,3 @@
-//SPD God Mode: a launcher that runs the installed Shattered Pixel Dungeon app with a mod menu on top.
+//SPD Labs: a launcher that runs the installed Shattered Pixel Dungeon app with a mod menu on top.
 // Build with ./gradlew assembleRelease
-rootProject.name = 'spd-god-mode'
+rootProject.name = 'spd-labs'
