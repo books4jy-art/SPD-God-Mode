@@ -16,7 +16,7 @@ pixel font and sprites.
 
 ## The Labs window
 
-Tap the red **LABS** button in the game (drag it to move it). The window has five tabs:
+Tap the red **LABS** button in the game to open or close the window (drag it to move it). The window has five tabs:
 
 - **Items:** everything in the game's own item catalog (the journal's), as sprites in a grid, in
   the same groups. Pick an upgrade level and an amount, then tap a sprite to put it in your backpack.
@@ -60,7 +60,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.1.apk](apk/SPD-Labs-2.1.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.2.apk](apk/SPD-Labs-2.2.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
