@@ -18,16 +18,22 @@ pixel font and sprites.
 
 Tap the red **LABS** button in the game (drag it to move it). The window has five tabs:
 
-- **Items:** every item the game can make, as sprites in a grid, sorted by kind. Pick an upgrade
-  level and an amount, then tap a sprite to put it in your backpack.
-- **Spawn:** a grid of every **enemy**, **trap** and **object** (skeletons, gravestones, remains,
-  chests, locked and crystal chests with their keys, statues, barricades, bookshelves, grass,
-  embers). Tap one, then tap tiles in the dungeon to place it there, as many as you like. Tap your
-  hero to stop.
+- **Items:** everything in the game's own item catalog (the journal's), as sprites in a grid, in
+  the same groups. Pick an upgrade level and an amount, then tap a sprite to put it in your backpack.
+- **Spawn:** everything in the game's own bestiary, in its groups: regional enemies, bosses and
+  their summons, universal enemies (mimics, statues, wraiths...), rare and quest enemies, NPCs,
+  allies, every trap and every plant; then objects (skeletons, gravestones, remains, chests,
+  locked and crystal chests with their keys, statues, barricades, bookshelves, grass, embers). Tap
+  one, then tap a tile in the dungeon to place it there. Tengu, DM-300 (and its pylons) and the
+  Dwarf King only work on their own boss floor, so Labs asks you to rebuild the floor as that boss
+  layout first.
 - **Levels:**
-  - **Rebuild this floor as:** every level layout in the game, by region (Sewers, Prison, Caves,
-    City, Halls), including the boss floors (marked with a skull) and the final floor. Tap one to
-    rebuild the floor you're on with that layout. Boss layouts on other floors are experimental.
+  - **Type** and **Shape:** pick a floor type (Normal, Overgrown, Waterlogged, Chasms, Dark, Large,
+    Dangerous, Hidden) and a map shape (Loop or Figure eight) for the next rebuild. The game only
+    has floor types past floor 1 and away from boss floors.
+  - **Rebuild this floor as:** every level layout, by region, including the boss floors (marked
+    with a skull) and the final floor. Each rebuild makes a new map. Boss layouts on other floors
+    are experimental.
   - **Go to floor:** floors 1 to 26; tap a number to travel there.
 - **Cheats:** **No damage** and **Infinite health** toggles; add levels, strength, gold or alchemy
   energy; heal, fill hunger, identify everything you carry.
@@ -54,7 +60,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.0.apk](apk/SPD-Labs-2.0.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.1.apk](apk/SPD-Labs-2.1.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
