@@ -26,7 +26,7 @@ Tap the red **LABS** button in the game to open or close the window (drag it to 
   locked and crystal chests with their keys, statues, barricades, bookshelves, grass, embers). Tap
   one, then tap a tile in the dungeon to place it there. Tengu, DM-300 (and its pylons) and the
   Dwarf King only work on their own boss floor, so Labs asks you to rebuild the floor as that boss
-  layout first.
+  layout first. The Greater elemental only works in the vault it guards.
 - **Levels:**
   - **Type** and **Shape:** pick a floor type (Normal, Overgrown, Waterlogged, Chasms, Dark, Large,
     Dangerous, Hidden) and a map shape (Loop or Figure eight) for the next rebuild. The game only
@@ -60,7 +60,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.3.apk](apk/SPD-Labs-2.3.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.4.apk](apk/SPD-Labs-2.4.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
