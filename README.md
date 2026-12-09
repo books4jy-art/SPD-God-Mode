@@ -60,7 +60,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.2.apk](apk/SPD-Labs-2.2.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.3.apk](apk/SPD-Labs-2.3.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
