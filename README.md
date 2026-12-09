@@ -24,7 +24,10 @@ Tap the red **LABS** button in the game to open or close the window (drag it to 
   their summons, universal enemies (mimics, statues, wraiths...), rare and quest enemies, NPCs,
   allies, every trap and every plant; then objects (skeletons, gravestones, remains, chests,
   locked and crystal chests with their keys, statues, barricades, bookshelves, grass, embers). Tap
-  one, then tap a tile in the dungeon to place it there. Tengu, DM-300 (and its pylons) and the
+  one, then tap a tile in the dungeon to place it there. Turn on **Spawn in a grid** and set a width
+  and height to place many at once: tap where the grid goes (tap again to move it), and its tiles
+  show green where something will spawn and red where they're blocked (walls, your hero,
+  creatures, items, traps, plants); then press **Confirm spawn** in the bottom right corner. Tengu, DM-300 (and its pylons) and the
   Dwarf King only work on their own boss floor, so Labs asks you to rebuild the floor as that boss
   layout first. The Greater elemental only works in the vault it guards.
 - **Levels:**
@@ -60,7 +63,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.4.apk](apk/SPD-Labs-2.4.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.5.apk](apk/SPD-Labs-2.5.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
