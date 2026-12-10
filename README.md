@@ -24,6 +24,8 @@ Tap the red **LABS** button in the game to open or close the window (drag it to 
   **Tap to see what it is first** shows an item's real name and description (without identifying
   it for your run) before you add it. Keys go to your key display and open locks on the floor
   you're on.
+  The upgrade level also applies to trinkets, up to +3 (the most the game's trinkets go), and
+  **Upgrade trinkets (+1)** in Cheats raises the trinkets you carry by one level.
 - **Spawn:** everything in the game's own bestiary, in its groups: regional enemies, bosses and
   their summons, universal enemies (mimics, statues, wraiths...), rare and quest enemies, NPCs,
   allies, every trap and every plant; then objects (skeletons, gravestones, remains, chests,
@@ -67,7 +69,7 @@ Shattered Pixel Dungeon v4.0.2.
 
 ### Keeping the official app: SPD Labs module
 
-The module APK is [apk/SPD-Labs-2.6.apk](apk/SPD-Labs-2.6.apk). Installing it on its own
+The module APK is [apk/SPD-Labs-2.7.apk](apk/SPD-Labs-2.7.apk). Installing it on its own
 does **not** change the official app: Android doesn't let one app load into another, so it needs
 LSPosed or LSPatch to get inside the game. You also need Shattered Pixel Dungeon installed (Play
 Store, or https://github.com/00-evan/shattered-pixel-dungeon/releases) and Android 11 or newer for
